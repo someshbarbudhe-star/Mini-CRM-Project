@@ -1,0 +1,23 @@
+body{
+font-family:Arial;
+padding:40px;
+background:#f4f4f4;
+}
+
+input,select{
+padding:10px;
+margin:5px;
+}
+
+button{
+padding:10px 20px;
+background:blue;
+color:white;
+border:none;
+}
+
+li{
+background:white;
+padding:10px;
+margin:10px 0;
+}
